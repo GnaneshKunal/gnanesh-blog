@@ -25,7 +25,7 @@ const EXPERIENCE = [
     period: "Sept 2021-Present",
     company: "Setu",
     companyUrl: "https://setu.co",
-    role: "Senior Software Engineer",
+    role: "Senior Software Engineer, Tech Lead",
     highlights: [
       "Built and own the AI-powered workflow harness and OpenRouter integrations at Setu, covering multi-stage verification, model routing, and provider configuration for high-confidence automated task execution in production",
       "Led and maintained mission-critical payment infrastructure serving India's largest credit card payment provider, ensuring 99.95% uptime while handling 150+ TPS consistently with peak loads of over 200 TPS, demonstrating system resilience at scale",
