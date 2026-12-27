@@ -27,12 +27,14 @@ const EXPERIENCE = [
     companyUrl: "https://setu.co",
     role: "Senior Software Engineer",
     highlights: [
+      "Built and own the AI-powered workflow harness and OpenRouter integrations at Setu, covering multi-stage verification, model routing, and provider configuration for high-confidence automated task execution in production",
       "Led and maintained mission-critical payment infrastructure serving India's largest credit card payment provider, ensuring 99.95% uptime while handling 150+ TPS consistently with peak loads of over 200 TPS, demonstrating system resilience at scale",
+      "Deployed bots and other AI flows for a forex product, adding decision models to existing models to replace static checks and pattern matching, increasing the matching rate from 65% to 99%",
+      "Maintain ZDR compliance for OpenRouter and AI flows, ensuring data is properly redacted, required plugins are added, and requests route to approved providers with appropriate quantization selections, with Claw Patrol, nono.sh, and sbx incorporated so AI workloads run sandboxed",
       "Progressed from mentoring intern cohorts to leading 2 engineering teams, driving execution and engineering standards across squads",
       "Re-architected payment infrastructure from monolithic to event-driven architecture, scaling system capacity from 100 RPS to 750+ RPS while maintaining strong consistency through Redis integration",
       "Achieved 100% system uptime through fault-tolerant design and proactive monitoring, implementing automated failover mechanisms and immediate incident response protocols",
       "Architected critical optimization of transaction table storage (2.39 TB/partition, 8TB+ total, $2K+ monthly costs) reducing partitions by 45%—analyzed TOAST overhead from encrypted JSONB payloads, designed and prototyped stateless message-driven architecture shifting payload storage from PostgreSQL to RabbitMQ in-memory processing, achieving $27K annual cost savings, faster query performance, reduced replication lag, and improved PII security across production environments",
-      "Built an AI-powered workflow harness with a multi-stage verification system, delivering high-confidence automated task execution in production",
       "Designed end-to-end NPCI settlement reconciliation system replacing Debezium+Kafka multi-service pipeline—implemented memory-efficient streaming parser (xml.Decoder), bulk CTE-based SQL updates with keyset pagination, and SQS-driven automation for refunds/notifications, eliminating manual processes and enabling instant reconciliation, automated NPCI alerts, missing file detection, and direct FinOps cost analysis",
       "Led redesign of biller reporting from batch to real-time system, evaluating and implementing PostgreSQL logical replication over CDC/trigger alternatives—deployed partitioned replica database with PL/pgSQL triggers for denormalized aggregations, reducing reporting latency from 30-60 minutes to <1 minute while meeting NPS Biller SLAs even during settlement processing/high load, isolating workload and enabling horizontal scaling",
       "Led comprehensive k6-based load testing initiative for high-volume client onboarding, scaling system from 917 to 3621 RPS—identified and resolved critical bottlenecks (21-30s p99 latencies, 9% error rates, infrastructure crashes), implemented multi-tier optimization strategy (RDS proxy, multi-shard ElastiCache, ECS auto-scaling), achieving <50ms p99 latency, zero crashes, and significant cost reduction strategies",
@@ -84,9 +86,9 @@ const EXPERIENCE = [
 
 const TECHNICAL_SKILLS = {
   "Languages": "Golang, Python, Rust, TypeScript, C",
-  "Technologies": "React, Docker, Redis, Git, PostgreSQL, RabbitMQ",
+  "Technologies": "React, Docker, Redis, Git, PostgreSQL, RabbitMQ, OpenRouter",
   "Cloud & Infrastructure": "AWS, Kubernetes, Terraform",
-  "Specializations": "Distributed Systems, System Programming, Reverse Engineering",
+  "Specializations": "Distributed Systems, System Programming, Reverse Engineering, AI Harness Engineering",
 };
 
 const PROJECTS = [
@@ -110,7 +112,7 @@ const EDUCATION = {
   degree: "B.Tech. in Computer Science",
 };
 
-const LAST_UPDATED = "June 2, 2026";
+const LAST_UPDATED = "December 27, 2026";
 
 // ============================================
 // RESUME RENDERING - Markup/presentation layer
