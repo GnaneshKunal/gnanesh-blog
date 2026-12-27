@@ -18,7 +18,7 @@ const PERSONAL_INFO = {
   linkedin: "linkedin.com/in/gnanesh-kunal",
 };
 
-const SUMMARY = "Language-agnostic engineer with expertise in software development, demonstrating strong capabilities in understanding requirements, taking ownership of design, building, and maintaining solutions. Experienced in distributed systems, payment technologies, and open-source contributions.";
+const SUMMARY = "Senior Software Engineer and Tech Lead at Setu, leading engineering teams and owning mission-critical payment infrastructure and distributed systems at scale. Also handles AI provider infrastructure, including OpenRouter integrations, harness engineering, and decision models. Language-agnostic engineer experienced in taking ownership from requirements through design, building, and maintenance, with open-source contributions.";
 
 const EXPERIENCE = [
   {
